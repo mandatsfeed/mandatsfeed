@@ -1,0 +1,26 @@
+{
+  "id": "starweb-he-ka-21-5980",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Unbesetzte Stellen an Studienseminaren",
+  "date": "2026-11-30",
+  "drsNr": "21/5980",
+  "persons": [
+    {
+      "slug": "daniel-may",
+      "name": "Daniel May",
+      "name_padoka": "May, Daniel",
+      "role": "fragesteller",
+      "fraktion": "BÜNDNIS 90/DIE GRÜNEN"
+    }
+  ],
+  "fraktionen": [
+    "bundnis-90-die-gruenen"
+  ],
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/0/05980.pdf",
+    "filename": "05980.pdf"
+  }
+}

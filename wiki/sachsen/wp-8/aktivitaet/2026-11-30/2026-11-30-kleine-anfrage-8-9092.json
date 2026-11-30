@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9092",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Bewilligungs- und Auszahlungsverfahren bei der Kofinanzierung des Breitbandausbaus in Sachsen (Nachfrage zur Drs. 8/8799)",
+  "date": "2026-11-30",
+  "drsNr": "8/9092",
+  "persons": [
+    {
+      "slug": "bernd-rudolph",
+      "name": "Bernd Rudolph",
+      "name_padoka": "Rudolph, Bernd",
+      "role": "fragesteller",
+      "fraktion": "BSW"
+    }
+  ],
+  "fraktionen": [
+    "bsw"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55454",
+    "filename": "Drs_8_9092_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}
