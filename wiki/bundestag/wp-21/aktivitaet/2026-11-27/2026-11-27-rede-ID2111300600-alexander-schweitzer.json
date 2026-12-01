@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111300600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Einzelplan 11",
+  "date": "2026-11-27",
+  "persons": [
+    {
+      "slug": "alexander-schweitzer",
+      "name": "Alexander Schweitzer",
+      "name_padoka": "Schweitzer, Alexander",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Bundesminister für Arbeit und Soziales"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/113",
+    "date": "2026-11-27",
+    "page": 14354
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf"
+  }
+}

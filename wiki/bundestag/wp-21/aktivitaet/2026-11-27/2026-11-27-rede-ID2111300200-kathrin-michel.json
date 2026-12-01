@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111300200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Einzelplan 11",
+  "date": "2026-11-27",
+  "persons": [
+    {
+      "slug": "kathrin-michel",
+      "name": "Kathrin Michel",
+      "name_padoka": "Michel, Kathrin",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/113",
+    "date": "2026-11-27",
+    "page": 14354
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf"
+  }
+}

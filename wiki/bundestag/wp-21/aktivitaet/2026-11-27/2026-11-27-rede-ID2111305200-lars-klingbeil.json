@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111305200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Tagesordnungspunkt II",
+  "date": "2026-11-27",
+  "persons": [
+    {
+      "slug": "lars-klingbeil",
+      "name": "Lars Klingbeil",
+      "name_padoka": "Klingbeil, Lars",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Bundesminister der Finanzen"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/113",
+    "date": "2026-11-27",
+    "page": 14354
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21113.pdf"
+  }
+}
