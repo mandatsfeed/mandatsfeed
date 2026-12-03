@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9108",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Fanprojekt Dynamo Dresden e. V. - Polizeieinsatz im Zusammenhang mit dem Fußballspiel zwischen Dynamo Dresden und dem FC St. Pauli am 28. November 2026",
+  "date": "2026-12-01",
+  "drsNr": "8/9108",
+  "persons": [
+    {
+      "slug": "andre-wendt",
+      "name": "André Wendt",
+      "name_padoka": "Wendt, André",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55488",
+    "filename": "Drs_8_9108_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

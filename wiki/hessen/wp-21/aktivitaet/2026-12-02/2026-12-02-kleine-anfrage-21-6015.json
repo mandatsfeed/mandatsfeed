@@ -1,0 +1,26 @@
+{
+  "id": "starweb-he-ka-21-6015",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Entwicklung der Ausgaben für die Hilfe zur Pflege in Hessen",
+  "date": "2026-12-02",
+  "drsNr": "21/6015",
+  "persons": [
+    {
+      "slug": "kathrin-anders",
+      "name": "Kathrin Anders",
+      "name_padoka": "Anders, Kathrin",
+      "role": "fragesteller",
+      "fraktion": "BÜNDNIS 90/DIE GRÜNEN"
+    }
+  ],
+  "fraktionen": [
+    "bundnis-90-die-gruenen"
+  ],
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/5/06015.pdf",
+    "filename": "06015.pdf"
+  }
+}
