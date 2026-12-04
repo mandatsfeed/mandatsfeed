@@ -1,0 +1,28 @@
+{
+  "id": "dip-ka-21-9553",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Tatsächliche Kosten der CO₂-Bepreisung im Rahmen des Brennstoffemissionshandelsgesetzes und des Europäischen Emissionshandels (EU-ETS 2), Belastungen für den Mittelstand und offene Fragen beim Übergang",
+  "date": "2026-12-03",
+  "persons": [
+    {
+      "slug": "manuel-krauthausen",
+      "name": "Manuel Krauthausen",
+      "name_padoka": "Krauthausen, Manuel",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/9553",
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/095/2109553.pdf",
+    "filename": "2109553.pdf"
+  }
+}

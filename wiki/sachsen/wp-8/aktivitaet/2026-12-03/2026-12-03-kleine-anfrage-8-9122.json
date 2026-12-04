@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9122",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Umlageverfahren des Sächsischen Ausbildungsfonds Pflegeberufe (SAFP) für die Pflegefachassistenzausbildung - Auswirkungen auf Tagespflegeeinrichtungen",
+  "date": "2026-12-03",
+  "drsNr": "8/9122",
+  "persons": [
+    {
+      "slug": "katja-dietz",
+      "name": "Katja Dietz",
+      "name_padoka": "Dietz, Katja",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55528",
+    "filename": "Drs_8_9122_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}
