@@ -1,5 +1,74 @@
 # Updates
 
+## 2026-12-05 13:51
+
+Insgesamt **16819 neu**, **0 aktualisiert**, **0 entfernt** in 5 Parlamenten.
+
+### Deutscher Bundestag
+
++16790 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Rede | Antrag | Kleine Anfrage | Große Anfrage | Gesetzentwurf | Abstimmung |
+|---|---|---|---|---|---|---|
+| AfD | +3095 | +294 | +1986 | +13 | +49 | +45 |
+| BSW | +13 | — | — | — | — | — |
+| Bundesregierung | +2324 | — | — | — | — | — |
+| BÜNDNIS 90/DIE GRÜNEN | +99 | +251 | +601 | +2 | +18 | — |
+| CDU/CSU | +3389 | +11 | — | — | +1 | +45 |
+| Die Linke | +1626 | +182 | +725 | +3 | +2 | +45 |
+| FDP | +57 | +9 | +20 | — | +2 | — |
+| Fraktionslose Abgeordnete | +102 | +3 | — | — | +5 | +45 |
+| SPD | +2240 | +11 | — | — | +1 | +45 |
+| unbekannt | — | +3 | +71 | — | — | — |
+
+### Sächsischer Landtag
+
++25 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Antrag | Kleine Anfrage | Abstimmung |
+|---|---|---|---|
+| AfD | — | +1 | +1 |
+| BSW | — | +3 | +1 |
+| BÜNDNISGRÜNE | +1 | +6 | — |
+| CDU | +1 | — | +1 |
+| Die Linke | +1 | +13 | +1 |
+| Fraktionslose Abgeordnete | — | — | +1 |
+| SPD | +1 | — | +1 |
+
+### Landtag Mecklenburg-Vorpommern
+
++2 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Abstimmung |
+|---|---|
+| AfD | +2 |
+| CDU | +2 |
+| Die Linke | +2 |
+| Fraktionslose Abgeordnete | +2 |
+| SPD | +2 |
+
+### Thüringer Landtag
+
++1 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Abstimmung |
+|---|---|
+| AfD | +1 |
+| CDU | +1 |
+| Die Linke | +1 |
+| Fraktionslose Abgeordnete | +1 |
+| SPD | +1 |
+
+### Hessischer Landtag
+
++1 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Antrag |
+|---|---|
+| CDU | +1 |
+| SPD | +1 |
+
+
 ## 2026-12-04 05:39
 
 Insgesamt **16798 neu**, **0 aktualisiert**, **0 entfernt** in 3 Parlamenten.

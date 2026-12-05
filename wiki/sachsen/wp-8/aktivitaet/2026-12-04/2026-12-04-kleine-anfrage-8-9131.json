@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9131",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Konsequenzen nach dem Urteil des VG Dresden (Az. 12 K 2222/25) zum Ausbau der K 9281 (Spreestraße) im Bereich der Spreeaue und aktueller Sachstand",
+  "date": "2026-12-04",
+  "drsNr": "8/9131",
+  "persons": [
+    {
+      "slug": "stefan-hartmann",
+      "name": "Stefan Hartmann",
+      "name_padoka": "Hartmann, Stefan",
+      "role": "fragesteller",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55545",
+    "filename": "Drs_8_9131_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

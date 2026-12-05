@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9136",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "KI-generierte Eingaben in gerichtlichen Verfahren (TOP I.25 der 97. JuMiKo am 19.11.2026)",
+  "date": "2026-12-04",
+  "drsNr": "8/9136",
+  "persons": [
+    {
+      "slug": "valentin-lippmann",
+      "name": "Valentin Lippmann",
+      "name_padoka": "Lippmann, Valentin",
+      "role": "fragesteller",
+      "fraktion": "BÜNDNISGRÜNE"
+    }
+  ],
+  "fraktionen": [
+    "bundnisgruene"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55565",
+    "filename": "Drs_8_9136_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}
