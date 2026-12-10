@@ -1,0 +1,26 @@
+{
+  "id": "starweb-he-ka-21-6090",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Gründung des Instituts für kulturelle Bildung",
+  "date": "2026-12-10",
+  "drsNr": "21/6090",
+  "persons": [
+    {
+      "slug": "hildegard-forster-heldmann",
+      "name": "Hildegard Förster-Heldmann",
+      "name_padoka": "Förster-Heldmann, Hildegard",
+      "role": "fragesteller",
+      "fraktion": "BÜNDNIS 90/DIE GRÜNEN"
+    }
+  ],
+  "fraktionen": [
+    "bundnis-90-die-gruenen"
+  ],
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/0/06090.pdf",
+    "filename": "06090.pdf"
+  }
+}
