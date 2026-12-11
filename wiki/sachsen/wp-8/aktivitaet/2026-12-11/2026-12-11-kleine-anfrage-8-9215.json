@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9215",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Widersprüchliche Modellzusagen für den Audi Q4-Nachfolger und Sicherung der Fahrzeugproduktion am Volkswagen-Standort Zwickau",
+  "date": "2026-12-11",
+  "drsNr": "8/9215",
+  "persons": [
+    {
+      "slug": "bernd-rudolph",
+      "name": "Bernd Rudolph",
+      "name_padoka": "Rudolph, Bernd",
+      "role": "fragesteller",
+      "fraktion": "BSW"
+    }
+  ],
+  "fraktionen": [
+    "bsw"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55691",
+    "filename": "Drs_8_9215_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

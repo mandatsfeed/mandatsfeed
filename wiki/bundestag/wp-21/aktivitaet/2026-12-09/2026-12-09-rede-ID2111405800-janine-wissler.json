@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111405800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Befragung der Bundesregierung",
+  "date": "2026-12-09",
+  "persons": [
+    {
+      "slug": "janine-wissler",
+      "name": "Janine Wissler",
+      "name_padoka": "Wissler, Janine",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/114",
+    "date": "2026-12-09",
+    "page": 14473
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21114.pdf"
+  }
+}

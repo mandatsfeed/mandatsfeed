@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9213",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Ausgabereste aus der Reitwegeabgabe und Entwicklung der Pferdehaltung in Sachsen",
+  "date": "2026-12-10",
+  "drsNr": "8/9213",
+  "persons": [
+    {
+      "slug": "tobias-heller",
+      "name": "Tobias Heller",
+      "name_padoka": "Heller, Tobias",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55689",
+    "filename": "Drs_8_9213_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

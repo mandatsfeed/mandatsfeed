@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111411800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Informationstechnische Systeme besser vor Angriffen schützen – Nationale Krisenvorsorge stärken",
+  "date": "2026-12-09",
+  "persons": [
+    {
+      "slug": "konrad-korner",
+      "name": "Konrad Körner",
+      "name_padoka": "Körner, Konrad",
+      "role": "redner",
+      "fraktion": "CDU/CSU",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/114",
+    "date": "2026-12-09",
+    "page": 14473
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21114.pdf"
+  }
+}

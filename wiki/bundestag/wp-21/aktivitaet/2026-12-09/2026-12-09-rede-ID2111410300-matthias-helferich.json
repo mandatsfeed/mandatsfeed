@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111410300",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Kunstfreiheit schützen – Lage von Kunst und Kultur in Deutschland — Kulturelle Infrastruktur sichern – Freie Kulturorte dauerhaft stärken",
+  "date": "2026-12-09",
+  "persons": [
+    {
+      "slug": "matthias-helferich",
+      "name": "Matthias Helferich",
+      "name_padoka": "Helferich, Matthias",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/114",
+    "date": "2026-12-09",
+    "page": 14473
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21114.pdf"
+  }
+}
