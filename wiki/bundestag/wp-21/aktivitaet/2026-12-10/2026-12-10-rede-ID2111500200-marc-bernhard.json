@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111500200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Wirksame Instrumente gegen Schrottimmobilien — Vorfahrt für bezahlbaren Wohnraum und nachhaltige Stadtentwicklung",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "marc-bernhard",
+      "name": "Marc Bernhard",
+      "name_padoka": "Bernhard, Marc",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

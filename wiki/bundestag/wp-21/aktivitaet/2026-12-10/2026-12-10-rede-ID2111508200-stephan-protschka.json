@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111508200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Aktuelle Stunde — Drittes Entlastungskabinett – Bürokratieabbau in Milliardenhöhe",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "stephan-protschka",
+      "name": "Stephan Protschka",
+      "name_padoka": "Protschka, Stephan",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

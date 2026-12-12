@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111509600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Bundesweiter Aktionsplan gegen Antifeminismus – Rechte von Frauen und queeren Menschen stärken – Demokratie schützen",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "kerstin-przygodda",
+      "name": "Kerstin Przygodda",
+      "name_padoka": "Przygodda, Kerstin",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

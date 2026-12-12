@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111506700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Brot, Bett und Seife – Streng reglementierte Bezahlkarte statt Geldleistungen für Asylbewerber",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "detlef-seif",
+      "name": "Detlef Seif",
+      "name_padoka": "Seif, Detlef",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

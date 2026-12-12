@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111505900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Brot, Bett und Seife – Streng reglementierte Bezahlkarte statt Geldleistungen für Asylbewerber",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "clara-bunger",
+      "name": "Clara Bünger",
+      "name_padoka": "Bünger, Clara",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

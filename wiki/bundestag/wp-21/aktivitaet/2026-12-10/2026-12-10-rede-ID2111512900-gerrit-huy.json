@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111512900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Reform der gesetzlichen Arbeitslosenversicherung – Finanzielle Resilienz und Versicherungsprinzip stärken, Arbeit entlasten — Sicherheit im Wandel – Eine Arbeitsversicherung für die ökologische und digitale Transformation",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "gerrit-huy",
+      "name": "Gerrit Huy",
+      "name_padoka": "Huy, Gerrit",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

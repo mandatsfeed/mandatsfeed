@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111509000",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Zum Tag der Menschenrechte",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "thomas-rachel",
+      "name": "Thomas Rachel",
+      "name_padoka": "Rachel, Thomas",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Beauftragter der Bundesregierung für Religions- und Weltanschauungsfreiheit"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

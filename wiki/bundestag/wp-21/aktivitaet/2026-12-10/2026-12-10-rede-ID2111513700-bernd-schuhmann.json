@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111513700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Unsere bedrohte Tier- und Pflanzenwelt schützen –Monitoring und Schadenserfassung invasiver Arten bundesweit einführen — Bundesverantwortung beim Management der Asiatischen Hornisse wahrnehmen",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "bernd-schuhmann",
+      "name": "Bernd Schuhmann",
+      "name_padoka": "Schuhmann, Bernd",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

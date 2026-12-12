@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111514300",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "15. Bericht der Beauftragten der Bundesregierung für Migration, Flüchtlinge und Integration — Integration in Deutschland – Ein wissenschaftsbasierter und indikatorengestützter Lagebericht",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "rasha-nasr",
+      "name": "Rasha Nasr",
+      "name_padoka": "Nasr, Rasha",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

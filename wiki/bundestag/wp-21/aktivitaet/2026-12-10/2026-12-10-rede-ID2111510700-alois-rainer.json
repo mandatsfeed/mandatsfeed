@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111510700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Komplexität nehmen, Bagatellgrenzen für Agrarförderung einführen — Bürokratiebelastung jetzt umfassend abbauen – Heimische Landwirtschaft sichern",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "alois-rainer",
+      "name": "Alois Rainer",
+      "name_padoka": "Rainer, Alois",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Bundesminister für Landwirtschaft, Ernährung und Heimat"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

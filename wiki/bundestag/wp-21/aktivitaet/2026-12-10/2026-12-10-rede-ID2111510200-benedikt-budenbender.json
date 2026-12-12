@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111510200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Komplexität nehmen, Bagatellgrenzen für Agrarförderung einführen — Bürokratiebelastung jetzt umfassend abbauen – Heimische Landwirtschaft sichern",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "benedikt-budenbender",
+      "name": "Benedikt Büdenbender",
+      "name_padoka": "Büdenbender, Benedikt",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

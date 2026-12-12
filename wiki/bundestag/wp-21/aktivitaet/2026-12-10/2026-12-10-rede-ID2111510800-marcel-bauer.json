@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111510800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Komplexität nehmen, Bagatellgrenzen für Agrarförderung einführen — Bürokratiebelastung jetzt umfassend abbauen – Heimische Landwirtschaft sichern",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "marcel-bauer",
+      "name": "Marcel Bauer",
+      "name_padoka": "Bauer, Marcel",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

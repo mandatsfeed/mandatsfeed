@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111501200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Wirksame Instrumente gegen Schrottimmobilien — Vorfahrt für bezahlbaren Wohnraum und nachhaltige Stadtentwicklung",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "verena-hubertz",
+      "name": "Verena Hubertz",
+      "name_padoka": "Hubertz, Verena",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Bundesministerin für Wohnen, Stadtentwicklung und Bauwesen"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

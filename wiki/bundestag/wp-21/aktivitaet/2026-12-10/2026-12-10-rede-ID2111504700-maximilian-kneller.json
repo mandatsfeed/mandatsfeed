@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111504700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Flexibel, digital und effizient – Ein Netzpaket für ein versorgungssicheres 100-Prozent-Erneuerbare-Energiesystem — Auf Kürzungen beim Erneuerbare-Energien-Gesetz verzichten – Zukunftsfähige Arbeitsplätze in der Wind- und Solarwirtschaft ausbauen – Bezahlbaren Strom aus Sonne und Wind für alle ermöglichen",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "maximilian-kneller",
+      "name": "Maximilian Kneller",
+      "name_padoka": "Kneller, Maximilian",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

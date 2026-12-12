@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111512800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Reform der gesetzlichen Arbeitslosenversicherung – Finanzielle Resilienz und Versicherungsprinzip stärken, Arbeit entlasten — Sicherheit im Wandel – Eine Arbeitsversicherung für die ökologische und digitale Transformation",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "rasha-nasr",
+      "name": "Rasha Nasr",
+      "name_padoka": "Nasr, Rasha",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111513800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "15. Bericht der Beauftragten der Bundesregierung für Migration, Flüchtlinge und Integration — Integration in Deutschland – Ein wissenschaftsbasierter und indikatorengestützter Lagebericht",
+  "date": "2026-12-10",
+  "persons": [
+    {
+      "slug": "natalie-pawlik",
+      "name": "Natalie Pawlik",
+      "name_padoka": "Pawlik, Natalie",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Staatsministerin beim Bundesminister für Arbeit und Soziales"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/115",
+    "date": "2026-12-10",
+    "page": 14698
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21115.pdf"
+  }
+}
