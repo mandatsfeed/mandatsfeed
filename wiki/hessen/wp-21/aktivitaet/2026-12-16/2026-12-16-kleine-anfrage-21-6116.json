@@ -1,0 +1,26 @@
+{
+  "id": "starweb-he-ka-21-6116",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Konsolidierungsbeitrag in Höhe von 67,8 Mio. Euro im Haushalt 2026 im Einzelplan des Kultusministeriums",
+  "date": "2026-12-16",
+  "drsNr": "21/6116",
+  "persons": [
+    {
+      "slug": "daniel-may",
+      "name": "Daniel May",
+      "name_padoka": "May, Daniel",
+      "role": "fragesteller",
+      "fraktion": "BÜNDNIS 90/DIE GRÜNEN"
+    }
+  ],
+  "fraktionen": [
+    "bundnis-90-die-gruenen"
+  ],
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/6/06116.pdf",
+    "filename": "06116.pdf"
+  }
+}

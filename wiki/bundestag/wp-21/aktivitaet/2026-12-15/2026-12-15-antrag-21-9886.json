@@ -1,0 +1,33 @@
+{
+  "id": "dip-drs-21-9886",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "antrag",
+  "title": "Für einen stabilen Südkaukasus im deutschen Interesse",
+  "date": "2026-12-15",
+  "persons": [
+    {
+      "slug": "tobias-teich",
+      "name": "Tobias Teich",
+      "name_padoka": "Teich, Tobias",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "alexander-wolf",
+      "name": "Alexander Wolf",
+      "name_padoka": "Wolf, Alexander",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/9886",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/098/2109886.pdf",
+    "filename": "2109886.pdf"
+  }
+}
