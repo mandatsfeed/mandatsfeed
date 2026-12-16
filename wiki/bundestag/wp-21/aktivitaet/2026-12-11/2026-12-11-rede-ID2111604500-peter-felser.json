@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111604500",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Keine Angst an der Supermarktkasse – Haushalte entlasten und versteckte Preiserhöhungen bekämpfen — Überhöhte Preisaufschläge der Supermärkte beenden – Gewinnmargen politisch begrenzen",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "peter-felser",
+      "name": "Peter Felser",
+      "name_padoka": "Felser, Peter",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

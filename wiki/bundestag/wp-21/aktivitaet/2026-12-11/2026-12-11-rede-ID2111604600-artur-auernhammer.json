@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111604600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Keine Angst an der Supermarktkasse – Haushalte entlasten und versteckte Preiserhöhungen bekämpfen — Überhöhte Preisaufschläge der Supermärkte beenden – Gewinnmargen politisch begrenzen",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "artur-auernhammer",
+      "name": "Artur Auernhammer",
+      "name_padoka": "Auernhammer, Artur",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

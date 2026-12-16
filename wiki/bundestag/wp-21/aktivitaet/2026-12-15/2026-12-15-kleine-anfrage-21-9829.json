@@ -1,0 +1,28 @@
+{
+  "id": "dip-ka-21-9829",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Erwerbstätigkeit, Sozialleistungsbezug und festgestellte Schwarzarbeit unter ausländischen Staatsangehörigen in Deutschland",
+  "date": "2026-12-15",
+  "persons": [
+    {
+      "slug": "raimond-scheirich",
+      "name": "Raimond Scheirich",
+      "name_padoka": "Scheirich, Raimond",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/9829",
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/098/2109829.pdf",
+    "filename": "2109829.pdf"
+  }
+}

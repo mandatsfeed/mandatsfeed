@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111602600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Das Scheitern der internationalen Klimavereinbarungen als Tatsache anerkennen – Klimapolitik beenden — Keine staatlichen Belastungen auf Grundlage von überzeichneten Klimaszenarien – Konsequenzen aus der Verwerfung von Hochemissions-Klimaprojektionen ziehen",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "thomas-gebhart",
+      "name": "Thomas Gebhart",
+      "name_padoka": "Gebhart, Thomas",
+      "role": "redner",
+      "fraktion": "CDU/CSU",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

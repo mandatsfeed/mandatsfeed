@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9230",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Verfügbarkeit und Einsatz von HVO100 sowie Berücksichtigung alternativer Kraftstoffe bei Dienstfahrzeugen des Freistaates Sachsen",
+  "date": "2026-12-15",
+  "drsNr": "8/9230",
+  "persons": [
+    {
+      "slug": "jan-oliver-zwerg",
+      "name": "Jan-Oliver Zwerg",
+      "name_padoka": "Zwerg, Jan-Oliver",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=55743",
+    "filename": "Drs_8_9230_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

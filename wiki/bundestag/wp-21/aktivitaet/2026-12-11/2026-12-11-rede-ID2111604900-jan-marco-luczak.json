@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111604900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Zielgerichtete Wohngeldförderung unverändert beibehalten und Anpassung zum 1. Januar 2027 umsetzen — Keine Einschnitte beim Wohngeld – Entlastung für Familien und Rentnerinnen und Rentner sichern",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "jan-marco-luczak",
+      "name": "Jan-Marco Luczak",
+      "name_padoka": "Luczak, Jan-Marco",
+      "role": "redner",
+      "fraktion": "CDU/CSU",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

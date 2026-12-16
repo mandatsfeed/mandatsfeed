@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111600700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Pflegeversicherung solidarisch und bedarfsgerecht ausrichten — Pflegende An- und Zugehörige unterstützen – Pflegelohn einführen",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "martin-sichert",
+      "name": "Martin Sichert",
+      "name_padoka": "Sichert, Martin",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

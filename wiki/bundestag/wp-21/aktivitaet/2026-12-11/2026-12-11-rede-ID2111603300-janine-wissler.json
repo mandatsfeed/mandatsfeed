@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111603300",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Marktwirtschaftliche Preisfindung an Tankstellen wiederherstellen – 12-Uhr-Tankregel und Kraftstoffpreisanpassungsgesetz ersatzlos aufheben — Übergewinne steuerlich erfassen, Preise dämpfen und Krisenlasten gerecht verteilen",
+  "date": "2026-12-11",
+  "persons": [
+    {
+      "slug": "janine-wissler",
+      "name": "Janine Wissler",
+      "name_padoka": "Wissler, Janine",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/116",
+    "date": "2026-12-11",
+    "page": 14779
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21116.pdf"
+  }
+}

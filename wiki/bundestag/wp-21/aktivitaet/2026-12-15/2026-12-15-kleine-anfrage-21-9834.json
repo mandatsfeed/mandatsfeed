@@ -1,0 +1,35 @@
+{
+  "id": "dip-ka-21-9834",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Koordinierung der Entwicklung und Umsetzung eines Samenplantagenkonzeptes für Alternativbaumarten durch die Bund-Länder-Arbeitsgruppe \"Forstliche Genressourcen und Forstsaatgutrecht\"",
+  "date": "2026-12-15",
+  "persons": [
+    {
+      "slug": "peter-felser",
+      "name": "Peter Felser",
+      "name_padoka": "Felser, Peter",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "stephan-protschka",
+      "name": "Stephan Protschka",
+      "name_padoka": "Protschka, Stephan",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/9834",
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/098/2109834.pdf",
+    "filename": "2109834.pdf"
+  }
+}
