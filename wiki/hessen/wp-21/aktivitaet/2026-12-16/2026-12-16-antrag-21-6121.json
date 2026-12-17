@@ -1,0 +1,55 @@
+{
+  "id": "starweb-he-drs-21-6121",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "antrag",
+  "title": "Gendergerechte Sprache und QSL-Mittel an der TU Darmstadt",
+  "date": "2026-12-16",
+  "drsNr": "21/6121",
+  "persons": [
+    {
+      "slug": "frank-dr-grobe",
+      "name": "Frank Dr. Grobe",
+      "name_padoka": "Grobe, Frank Dr.",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "jochen-k-roos",
+      "name": "Jochen K. Roos",
+      "name_padoka": "Roos, Jochen K.",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "lothar-mulch",
+      "name": "Lothar Mulch",
+      "name_padoka": "Mulch, Lothar",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "heiko-scholz",
+      "name": "Heiko Scholz",
+      "name_padoka": "Scholz, Heiko",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "pascal-schleich",
+      "name": "Pascal Schleich",
+      "name_padoka": "Schleich, Pascal",
+      "role": "antragsteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "subtype": "Berichtsantrag",
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/1/06121.pdf",
+    "filename": "06121.pdf"
+  }
+}
