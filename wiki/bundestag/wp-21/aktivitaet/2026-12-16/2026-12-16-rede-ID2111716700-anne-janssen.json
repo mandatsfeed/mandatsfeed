@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111716700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Geschäfte mit Individuellen Gesundheitsleistungen einschränken – Patientinnen und Patienten schützen — Ambulante Gesundheitsversorgung fit für die Zukunft machen",
+  "date": "2026-12-16",
+  "persons": [
+    {
+      "slug": "anne-janssen",
+      "name": "Anne Janssen",
+      "name_padoka": "Janssen, Anne",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/117",
+    "date": "2026-12-16",
+    "page": 14887
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21117.pdf"
+  }
+}

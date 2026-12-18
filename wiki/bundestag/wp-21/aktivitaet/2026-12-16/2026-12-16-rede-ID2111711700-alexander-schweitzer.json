@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111711700",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Befragung der Bundesregierung",
+  "date": "2026-12-16",
+  "persons": [
+    {
+      "slug": "alexander-schweitzer",
+      "name": "Alexander Schweitzer",
+      "name_padoka": "Schweitzer, Alexander",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Bundesminister für Arbeit und Soziales"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/117",
+    "date": "2026-12-16",
+    "page": 14887
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21117.pdf"
+  }
+}

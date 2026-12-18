@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111715800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Tagesordnungspunkt 5",
+  "date": "2026-12-16",
+  "persons": [
+    {
+      "slug": "aaron-valent",
+      "name": "Aaron Valent",
+      "name_padoka": "Valent, Aaron",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/117",
+    "date": "2026-12-16",
+    "page": 14887
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21117.pdf"
+  }
+}

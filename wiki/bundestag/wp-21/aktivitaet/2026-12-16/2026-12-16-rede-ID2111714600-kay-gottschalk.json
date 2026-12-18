@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111714600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Fortführung der Energiesteuersenkung für Kraftstoffe über den 31. Dezember 2026 hinaus und Verzicht auf weitere klimapolitisch begründete Mehrbelastungen — Tanken bezahlbar machen – Kraftstoffpreise wirksam senken, Pendler und Bürger entlasten",
+  "date": "2026-12-16",
+  "persons": [
+    {
+      "slug": "kay-gottschalk",
+      "name": "Kay Gottschalk",
+      "name_padoka": "Gottschalk, Kay",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/117",
+    "date": "2026-12-16",
+    "page": 14887
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21117.pdf"
+  }
+}
