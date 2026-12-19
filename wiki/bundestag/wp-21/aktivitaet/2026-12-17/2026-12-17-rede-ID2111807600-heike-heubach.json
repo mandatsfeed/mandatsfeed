@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111807600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "20 Jahre UN-Behindertenrechtskonvention – Inklusion bleibt kontinuierliche Aufgabe",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "heike-heubach",
+      "name": "Heike Heubach",
+      "name_padoka": "Heubach, Heike",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}

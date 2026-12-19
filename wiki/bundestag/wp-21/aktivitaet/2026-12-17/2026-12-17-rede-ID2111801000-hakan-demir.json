@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111801000",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Faire Mieten jetzt – Schutz und Aufklärung für Mieterinnen und Mieter — Mieterinnen und Mieter besser schützen – Erste Mietrechtsnovelle sofort umsetzen",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "hakan-demir",
+      "name": "Hakan Demir",
+      "name_padoka": "Demir, Hakan",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}

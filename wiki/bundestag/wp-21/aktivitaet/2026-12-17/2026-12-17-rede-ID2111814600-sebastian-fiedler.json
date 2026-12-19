@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111814600",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Die russische Schattenflotte entschlossen bekämpfen — Die russische Schattenflotte konsequent bekämpfen und europäische Sanktionen durchsetzen",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "sebastian-fiedler",
+      "name": "Sebastian Fiedler",
+      "name_padoka": "Fiedler, Sebastian",
+      "role": "redner",
+      "fraktion": "SPD"
+    }
+  ],
+  "fraktionen": [
+    "spd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}

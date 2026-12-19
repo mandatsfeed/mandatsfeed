@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111809900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Film- und Kinostandort Deutschland stärken — Stärkung der Filmkultur durch verlässliche Förderung, gesetzliche Investitionsverpflichtung für Streaming-Dienste und steuerliche Anreize",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "david-schliesing",
+      "name": "David Schliesing",
+      "name_padoka": "Schliesing, David",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}

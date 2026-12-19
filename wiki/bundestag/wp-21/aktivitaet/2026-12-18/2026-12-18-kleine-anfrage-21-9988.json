@@ -1,0 +1,28 @@
+{
+  "id": "dip-ka-21-9988",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Wasserverfügbarkeit, Wassernutzungskonkurrenzen und die Sicherung landwirtschaftlicher Wasserrechte",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "christian-reck",
+      "name": "Christian Reck",
+      "name_padoka": "Reck, Christian",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/9988",
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/099/2109988.pdf",
+    "filename": "2109988.pdf"
+  }
+}

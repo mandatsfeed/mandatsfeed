@@ -1,0 +1,54 @@
+{
+  "id": "starweb-he-ka-21-6131",
+  "source": "starweb",
+  "parliament": "hessen",
+  "wp": 21,
+  "type": "grosse_anfrage",
+  "title": "Politisch motivierte Kriminalstatistik? Einzelfallbetrachtungen von rechtsextremistischen Straf- und Gewalttaten in Hessen im Jahre 2025",
+  "date": "2026-12-18",
+  "drsNr": "21/6131",
+  "persons": [
+    {
+      "slug": "christian-rohde",
+      "name": "Christian Rohde",
+      "name_padoka": "Rohde, Christian",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "sandra-weegels",
+      "name": "Sandra Weegels",
+      "name_padoka": "Weegels, Sandra",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "pascal-schleich",
+      "name": "Pascal Schleich",
+      "name_padoka": "Schleich, Pascal",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "bernd-erich-vohl",
+      "name": "Bernd Erich Vohl",
+      "name_padoka": "Vohl, Bernd Erich",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    },
+    {
+      "slug": "dimitri-schulz",
+      "name": "Dimitri Schulz",
+      "name_padoka": "Schulz, Dimitri",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "document": {
+    "url": "http://starweb.hessen.de/cache/DRS/21/1/06131.pdf",
+    "filename": "06131.pdf"
+  }
+}

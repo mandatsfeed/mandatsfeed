@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111813200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Zusatzpunkt 16",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "steffen-janich",
+      "name": "Steffen Janich",
+      "name_padoka": "Janich, Steffen",
+      "role": "redner",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}

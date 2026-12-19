@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111809100",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Friedensdiplomatie des Vatikans unterstützen – Gemeinsam für eine diplomatische Lösung im Ukraine-Krieg",
+  "date": "2026-12-17",
+  "persons": [
+    {
+      "slug": "thomas-rachel",
+      "name": "Thomas Rachel",
+      "name_padoka": "Rachel, Thomas",
+      "role": "redner",
+      "fraktion": "Bundesregierung",
+      "funktion": "Beauftragter der Bundesregierung für Religions- und Weltanschauungsfreiheit"
+    }
+  ],
+  "fraktionen": [
+    "bundesregierung"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/118",
+    "date": "2026-12-17",
+    "page": 15107
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21118.pdf"
+  }
+}
