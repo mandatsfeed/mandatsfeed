@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9495",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Entwicklung des dualen Studiengangs \"Physician Assistant\" an der Dualen Hochschule Sachsen am Standort Plauen",
+  "date": "2026-12-21",
+  "drsNr": "8/9495",
+  "persons": [
+    {
+      "slug": "ronny-kupke",
+      "name": "Ronny Kupke",
+      "name_padoka": "Kupke, Ronny",
+      "role": "fragesteller",
+      "fraktion": "BSW"
+    }
+  ],
+  "fraktionen": [
+    "bsw"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=56042",
+    "filename": "Drs_8_9495_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

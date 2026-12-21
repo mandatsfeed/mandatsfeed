@@ -1,0 +1,28 @@
+{
+  "id": "dip-ka-21-10017",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "kleine_anfrage",
+  "title": "Preisänderungsklauseln in Fernwärmeverträgen und Ausgestaltung der geplanten Bundespreisaufsicht",
+  "date": "2026-12-21",
+  "persons": [
+    {
+      "slug": "tobias-matthias-peterka",
+      "name": "Tobias Matthias Peterka",
+      "name_padoka": "Peterka, Tobias Matthias",
+      "role": "fragesteller",
+      "fraktion": "AfD"
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "drsNr": "21/10017",
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort",
+  "document": {
+    "url": "https://dserver.bundestag.de/btd/21/100/2110017.pdf",
+    "filename": "2110017.pdf"
+  }
+}
