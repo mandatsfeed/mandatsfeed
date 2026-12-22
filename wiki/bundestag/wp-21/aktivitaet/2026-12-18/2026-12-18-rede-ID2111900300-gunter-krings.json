@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111900300",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Zusatzpunkt 29",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "gunter-krings",
+      "name": "Günter Krings",
+      "name_padoka": "Krings, Günter",
+      "role": "redner",
+      "fraktion": "CDU/CSU",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

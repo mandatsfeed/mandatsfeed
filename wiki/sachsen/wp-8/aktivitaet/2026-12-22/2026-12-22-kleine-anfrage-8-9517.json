@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9517",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Nachfrage zur Kleinen Anfrage Drs. 8/8994 - Amtliche Tierschutzkontrollen, festgestellte Verstöße und Überlastungsanzeigen\nin den sächsischen Veterinärämtern",
+  "date": "2026-12-22",
+  "drsNr": "8/9517",
+  "persons": [
+    {
+      "slug": "ronny-kupke",
+      "name": "Ronny Kupke",
+      "name_padoka": "Kupke, Ronny",
+      "role": "fragesteller",
+      "fraktion": "BSW"
+    }
+  ],
+  "fraktionen": [
+    "bsw"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=56110",
+    "filename": "Drs_8_9517_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}

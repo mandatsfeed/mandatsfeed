@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111903200",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke — Rohdaten klinischer Prüfungen von Arzneimitteln offenlegen",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "nora-seitz",
+      "name": "Nora Seitz",
+      "name_padoka": "Seitz, Nora",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111903000",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Keine weitere Erhöhung der Regelaltersgrenze — Abschlagsfreie Rente für besonders langjährig Versicherte erhalten",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "thomas-silberhorn",
+      "name": "Thomas Silberhorn",
+      "name_padoka": "Silberhorn, Thomas",
+      "role": "redner",
+      "fraktion": "CDU/CSU"
+    }
+  ],
+  "fraktionen": [
+    "cdu-csu"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

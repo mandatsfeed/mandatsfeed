@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111903800",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke — Rohdaten klinischer Prüfungen von Arzneimitteln offenlegen",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "michael-kaufmann",
+      "name": "Michael Kaufmann",
+      "name_padoka": "Kaufmann, Michael",
+      "role": "redner",
+      "fraktion": "AfD",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111901900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Keine weitere Erhöhung der Regelaltersgrenze — Abschlagsfreie Rente für besonders langjährig Versicherte erhalten",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "sarah-vollath",
+      "name": "Sarah Vollath",
+      "name_padoka": "Vollath, Sarah",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

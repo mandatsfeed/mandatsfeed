@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>mandatsfeed · Boris Rhein (Deutscher Bundestag, WP-21)</title>
+    <link>https://dip.bundestag.de/</link>
+    <description>Aufbereitung durch mandatsfeed. Die Daten stehen in DIP unter dip.bundestag.de kostenfrei zur Verfügung. Quelle: Deutscher Bundestag/Bundesrat – DIP. Ohne Gewähr für Richtigkeit.</description>
+    <language>de</language>
+    <item>
+      <guid isPermaLink="false">dip-rede-ID2111901200</guid>
+      <title>Zusatzpunkt 29</title>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <link>https://dserver.bundestag.de/btp/21/21119.pdf</link>
+      <description>Rede · Sprecher:in: Boris Rhein (Bundesregierung) · Plenarprotokoll 21/119, S. 15230</description>
+    </item>
+  </channel>
+</rss>

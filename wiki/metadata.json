@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:23:03.344Z",
+  "generatedAt": "2026-12-22T12:10:33.518Z",
   "parliaments": [
     {
       "slug": "bundestag",
@@ -5516,7 +5516,7 @@
               "parliament": "bundestag",
               "slug": "aaron-valent",
               "label": "Aaron Valent",
-              "count": 451,
+              "count": 452,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/aaron-valent/rss.xml",
               "externalFeeds": [
@@ -5596,8 +5596,8 @@
               "parliament": "bundestag",
               "slug": "agnes-conrad",
               "label": "Agnes Conrad",
-              "count": 451,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 452,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/agnes-conrad/rss.xml",
               "externalFeeds": [
                 {
@@ -5692,8 +5692,8 @@
               "parliament": "bundestag",
               "slug": "alexander-dobrindt",
               "label": "Alexander Dobrindt",
-              "count": 192,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 193,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/alexander-dobrindt/rss.xml",
               "externalFeeds": [
                 {
@@ -5829,8 +5829,8 @@
               "parliament": "bundestag",
               "slug": "alexis-l-giersch",
               "label": "Alexis L. Giersch",
-              "count": 485,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 486,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/alexis-l-giersch/rss.xml",
               "externalFeeds": [
                 {
@@ -6069,8 +6069,8 @@
               "parliament": "bundestag",
               "slug": "angelika-glockner",
               "label": "Angelika Glöckner",
-              "count": 85,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 86,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/angelika-glockner/rss.xml",
               "externalFeeds": [
                 {
@@ -6245,7 +6245,7 @@
               "parliament": "bundestag",
               "slug": "anne-mieke-bremer",
               "label": "Anne-Mieke Bremer",
-              "count": 541,
+              "count": 543,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/anne-mieke-bremer/rss.xml",
               "externalFeeds": [
@@ -6373,8 +6373,8 @@
               "parliament": "bundestag",
               "slug": "arne-raue",
               "label": "Arne Raue",
-              "count": 505,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 506,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/arne-raue/rss.xml",
               "externalFeeds": [
                 {
@@ -6421,7 +6421,7 @@
               "parliament": "bundestag",
               "slug": "ates-gurpinar",
               "label": "Ates Gürpinar",
-              "count": 394,
+              "count": 396,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ates-gurpinar/rss.xml",
               "externalFeeds": [
@@ -6469,8 +6469,8 @@
               "parliament": "bundestag",
               "slug": "axel-muller",
               "label": "Axel Müller",
-              "count": 90,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 91,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/axel-muller/rss.xml",
               "externalFeeds": [
                 {
@@ -6647,8 +6647,8 @@
               "parliament": "bundestag",
               "slug": "bernd-rutzel",
               "label": "Bernd Rützel",
-              "count": 71,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 72,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/bernd-rutzel/rss.xml",
               "externalFeeds": [
                 {
@@ -6727,8 +6727,8 @@
               "parliament": "bundestag",
               "slug": "birgit-bessin",
               "label": "Birgit Bessin",
-              "count": 442,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 443,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/birgit-bessin/rss.xml",
               "externalFeeds": [
                 {
@@ -6759,7 +6759,7 @@
               "parliament": "bundestag",
               "slug": "bodo-ramelow",
               "label": "Bodo Ramelow",
-              "count": 360,
+              "count": 361,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/bodo-ramelow/rss.xml",
               "externalFeeds": [
@@ -6814,6 +6814,15 @@
             {
               "kind": "person",
               "parliament": "bundestag",
+              "slug": "boris-rhein",
+              "label": "Boris Rhein",
+              "count": 1,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "rssUrl": "wiki/bundestag/wp-21/personen/boris-rhein/rss.xml"
+            },
+            {
+              "kind": "person",
+              "parliament": "bundestag",
               "slug": "britta-hasselmann",
               "label": "Britta Haßelmann",
               "count": 50,
@@ -6832,7 +6841,7 @@
               "parliament": "bundestag",
               "slug": "cansin-kokturk",
               "label": "Cansin Köktürk",
-              "count": 432,
+              "count": 435,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/cansin-kokturk/rss.xml",
               "externalFeeds": [
@@ -6880,8 +6889,8 @@
               "parliament": "bundestag",
               "slug": "carina-schiessl",
               "label": "Carina Schießl",
-              "count": 313,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 314,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/carina-schiessl/rss.xml",
               "externalFeeds": [
                 {
@@ -6912,8 +6921,8 @@
               "parliament": "bundestag",
               "slug": "carmen-wegge",
               "label": "Carmen Wegge",
-              "count": 116,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 117,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/carmen-wegge/rss.xml",
               "externalFeeds": [
                 {
@@ -7188,8 +7197,8 @@
               "parliament": "bundestag",
               "slug": "christian-douglas",
               "label": "Christian Douglas",
-              "count": 182,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 184,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christian-douglas/rss.xml",
               "externalFeeds": [
                 {
@@ -7204,7 +7213,7 @@
               "parliament": "bundestag",
               "slug": "christian-gorke",
               "label": "Christian Görke",
-              "count": 494,
+              "count": 495,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christian-gorke/rss.xml",
               "externalFeeds": [
@@ -7268,8 +7277,8 @@
               "parliament": "bundestag",
               "slug": "christian-moser",
               "label": "Christian Moser",
-              "count": 120,
-              "updatedAt": "2026-12-10T00:00:00.000Z",
+              "count": 122,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christian-moser/rss.xml",
               "externalFeeds": [
                 {
@@ -7373,7 +7382,7 @@
               "parliament": "bundestag",
               "slug": "christin-willnat",
               "label": "Christin Willnat",
-              "count": 482,
+              "count": 483,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christin-willnat/rss.xml",
               "externalFeeds": [
@@ -7389,8 +7398,8 @@
               "parliament": "bundestag",
               "slug": "christina-baum",
               "label": "Christina Baum",
-              "count": 462,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 463,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christina-baum/rss.xml",
               "externalFeeds": [
                 {
@@ -7421,8 +7430,8 @@
               "parliament": "bundestag",
               "slug": "christoph-birghan",
               "label": "Christoph Birghan",
-              "count": 651,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 652,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christoph-birghan/rss.xml",
               "externalFeeds": [
                 {
@@ -7535,8 +7544,8 @@
               "parliament": "bundestag",
               "slug": "christopher-drossler",
               "label": "Christopher Drößler",
-              "count": 197,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 198,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/christopher-drossler/rss.xml",
               "externalFeeds": [
                 {
@@ -7567,7 +7576,7 @@
               "parliament": "bundestag",
               "slug": "clara-bunger",
               "label": "Clara Bünger",
-              "count": 466,
+              "count": 467,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/clara-bunger/rss.xml",
               "externalFeeds": [
@@ -7649,8 +7658,8 @@
               "parliament": "bundestag",
               "slug": "claudia-weiss",
               "label": "Claudia Weiss",
-              "count": 385,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 386,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/claudia-weiss/rss.xml",
               "externalFeeds": [
                 {
@@ -7811,7 +7820,7 @@
               "parliament": "bundestag",
               "slug": "daniel-zerbin",
               "label": "Daniel Zerbin",
-              "count": 249,
+              "count": 250,
               "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/daniel-zerbin/rss.xml",
               "externalFeeds": [
@@ -7932,7 +7941,7 @@
               "parliament": "bundestag",
               "slug": "david-schliesing",
               "label": "David Schliesing",
-              "count": 620,
+              "count": 621,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/david-schliesing/rss.xml",
               "externalFeeds": [
@@ -8028,8 +8037,8 @@
               "parliament": "bundestag",
               "slug": "desiree-becker",
               "label": "Desiree Becker",
-              "count": 439,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 440,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/desiree-becker/rss.xml",
               "externalFeeds": [
                 {
@@ -8172,7 +8181,7 @@
               "parliament": "bundestag",
               "slug": "donata-vogtschmidt",
               "label": "Donata Vogtschmidt",
-              "count": 659,
+              "count": 661,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/donata-vogtschmidt/rss.xml",
               "externalFeeds": [
@@ -8396,7 +8405,7 @@
               "parliament": "bundestag",
               "slug": "evelyn-schotz",
               "label": "Evelyn Schötz",
-              "count": 284,
+              "count": 285,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/evelyn-schotz/rss.xml",
               "externalFeeds": [
@@ -8444,8 +8453,8 @@
               "parliament": "bundestag",
               "slug": "fabian-jacobi",
               "label": "Fabian Jacobi",
-              "count": 105,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 106,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/fabian-jacobi/rss.xml",
               "externalFeeds": [
                 {
@@ -8533,7 +8542,7 @@
               "parliament": "bundestag",
               "slug": "ferat-kocak",
               "label": "Ferat Koçak",
-              "count": 385,
+              "count": 387,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ferat-kocak/rss.xml",
               "externalFeeds": [
@@ -8581,8 +8590,8 @@
               "parliament": "bundestag",
               "slug": "florian-dorn",
               "label": "Florian Dorn",
-              "count": 89,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 92,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/florian-dorn/rss.xml",
               "externalFeeds": [
                 {
@@ -8629,8 +8638,8 @@
               "parliament": "bundestag",
               "slug": "florian-oest",
               "label": "Florian Oest",
-              "count": 76,
-              "updatedAt": "2026-12-10T00:00:00.000Z",
+              "count": 77,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/florian-oest/rss.xml",
               "externalFeeds": [
                 {
@@ -8821,8 +8830,8 @@
               "parliament": "bundestag",
               "slug": "georg-gunther",
               "label": "Georg Günther",
-              "count": 57,
-              "updatedAt": "2026-12-11T00:00:00.000Z",
+              "count": 59,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/georg-gunther/rss.xml",
               "externalFeeds": [
                 {
@@ -8878,8 +8887,8 @@
               "parliament": "bundestag",
               "slug": "gereon-bollmann",
               "label": "Gereon Bollmann",
-              "count": 410,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 411,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/gereon-bollmann/rss.xml",
               "externalFeeds": [
                 {
@@ -8999,7 +9008,7 @@
               "parliament": "bundestag",
               "slug": "gregor-gysi",
               "label": "Gregor Gysi",
-              "count": 350,
+              "count": 351,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/gregor-gysi/rss.xml",
               "externalFeeds": [
@@ -9031,8 +9040,8 @@
               "parliament": "bundestag",
               "slug": "gunter-krings",
               "label": "Günter Krings",
-              "count": 64,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 65,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/gunter-krings/rss.xml",
               "externalFeeds": [
                 {
@@ -9223,7 +9232,7 @@
               "parliament": "bundestag",
               "slug": "heidi-reichinnek",
               "label": "Heidi Reichinnek",
-              "count": 253,
+              "count": 255,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/heidi-reichinnek/rss.xml",
               "externalFeeds": [
@@ -9255,8 +9264,8 @@
               "parliament": "bundestag",
               "slug": "heiko-hain",
               "label": "Heiko Hain",
-              "count": 84,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 85,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/heiko-hain/rss.xml",
               "externalFeeds": [
                 {
@@ -9303,8 +9312,8 @@
               "parliament": "bundestag",
               "slug": "helge-lindh",
               "label": "Helge Lindh",
-              "count": 121,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 122,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/helge-lindh/rss.xml",
               "externalFeeds": [
                 {
@@ -9367,8 +9376,8 @@
               "parliament": "bundestag",
               "slug": "hendrik-streeck",
               "label": "Hendrik Streeck",
-              "count": 62,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 63,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/hendrik-streeck/rss.xml",
               "externalFeeds": [
                 {
@@ -9504,7 +9513,7 @@
               "parliament": "bundestag",
               "slug": "ina-latendorf",
               "label": "Ina Latendorf",
-              "count": 432,
+              "count": 433,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ina-latendorf/rss.xml",
               "externalFeeds": [
@@ -9568,8 +9577,8 @@
               "parliament": "bundestag",
               "slug": "ingo-vogel",
               "label": "Ingo Vogel",
-              "count": 81,
-              "updatedAt": "2026-11-12T00:00:00.000Z",
+              "count": 82,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ingo-vogel/rss.xml",
               "externalFeeds": [
                 {
@@ -9753,7 +9762,7 @@
               "parliament": "bundestag",
               "slug": "jan-krampe",
               "label": "Jan Krampe",
-              "count": 104,
+              "count": 108,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/jan-krampe/rss.xml"
             },
@@ -9890,8 +9899,8 @@
               "parliament": "bundestag",
               "slug": "janine-wissler",
               "label": "Janine Wissler",
-              "count": 293,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 295,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/janine-wissler/rss.xml",
               "externalFeeds": [
                 {
@@ -9986,8 +9995,8 @@
               "parliament": "bundestag",
               "slug": "jens-peick",
               "label": "Jens Peick",
-              "count": 72,
-              "updatedAt": "2026-12-10T00:00:00.000Z",
+              "count": 73,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/jens-peick/rss.xml",
               "externalFeeds": [
                 {
@@ -10018,8 +10027,8 @@
               "parliament": "bundestag",
               "slug": "joachim-bloch",
               "label": "Joachim Bloch",
-              "count": 503,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 505,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/joachim-bloch/rss.xml",
               "externalFeeds": [
                 {
@@ -10130,8 +10139,8 @@
               "parliament": "bundestag",
               "slug": "johannes-fechner",
               "label": "Johannes Fechner",
-              "count": 69,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 70,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/johannes-fechner/rss.xml",
               "externalFeeds": [
                 {
@@ -10338,7 +10347,7 @@
               "parliament": "bundestag",
               "slug": "jorrit-bosch",
               "label": "Jorrit Bosch",
-              "count": 369,
+              "count": 370,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/jorrit-bosch/rss.xml",
               "externalFeeds": [
@@ -10386,7 +10395,7 @@
               "parliament": "bundestag",
               "slug": "julia-christina-stange",
               "label": "Julia-Christina Stange",
-              "count": 279,
+              "count": 280,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/julia-christina-stange/rss.xml",
               "externalFeeds": [
@@ -10482,8 +10491,8 @@
               "parliament": "bundestag",
               "slug": "jurgen-cosse",
               "label": "Jürgen Coße",
-              "count": 67,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 69,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/jurgen-cosse/rss.xml",
               "externalFeeds": [
                 {
@@ -10562,8 +10571,8 @@
               "parliament": "bundestag",
               "slug": "karl-bar",
               "label": "Karl Bär",
-              "count": 108,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 109,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/karl-bar/rss.xml",
               "externalFeeds": [
                 {
@@ -10731,7 +10740,7 @@
               "parliament": "bundestag",
               "slug": "kathrin-gebel",
               "label": "Kathrin Gebel",
-              "count": 295,
+              "count": 296,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/kathrin-gebel/rss.xml",
               "externalFeeds": [
@@ -10779,8 +10788,8 @@
               "parliament": "bundestag",
               "slug": "katja-strauss-koster",
               "label": "Katja Strauss-Köster",
-              "count": 70,
-              "updatedAt": "2026-11-11T00:00:00.000Z",
+              "count": 71,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/katja-strauss-koster/rss.xml",
               "externalFeeds": [
                 {
@@ -10811,7 +10820,7 @@
               "parliament": "bundestag",
               "slug": "katrin-fey",
               "label": "Katrin Fey",
-              "count": 562,
+              "count": 564,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/katrin-fey/rss.xml",
               "externalFeeds": [
@@ -10900,8 +10909,8 @@
               "parliament": "bundestag",
               "slug": "kay-uwe-ziegler",
               "label": "Kay-Uwe Ziegler",
-              "count": 416,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 417,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/kay-uwe-ziegler/rss.xml",
               "externalFeeds": [
                 {
@@ -10932,8 +10941,8 @@
               "parliament": "bundestag",
               "slug": "kerstin-przygodda",
               "label": "Kerstin Przygodda",
-              "count": 403,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 404,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/kerstin-przygodda/rss.xml",
               "externalFeeds": [
                 {
@@ -11245,8 +11254,8 @@
               "parliament": "bundestag",
               "slug": "lea-reisner",
               "label": "Lea Reisner",
-              "count": 265,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 266,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/lea-reisner/rss.xml",
               "externalFeeds": [
                 {
@@ -11309,8 +11318,8 @@
               "parliament": "bundestag",
               "slug": "leon-eckert",
               "label": "Leon Eckert",
-              "count": 109,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 110,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/leon-eckert/rss.xml",
               "externalFeeds": [
                 {
@@ -11501,7 +11510,7 @@
               "parliament": "bundestag",
               "slug": "luke-hoss",
               "label": "Luke Hoß",
-              "count": 379,
+              "count": 381,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/luke-hoss/rss.xml",
               "externalFeeds": [
@@ -11574,7 +11583,7 @@
               "parliament": "bundestag",
               "slug": "maik-bruckner",
               "label": "Maik Brückner",
-              "count": 402,
+              "count": 403,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/maik-bruckner/rss.xml",
               "externalFeeds": [
@@ -11622,7 +11631,7 @@
               "parliament": "bundestag",
               "slug": "mandy-eissing",
               "label": "Mandy Eißing",
-              "count": 404,
+              "count": 405,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/mandy-eissing/rss.xml",
               "externalFeeds": [
@@ -11718,8 +11727,8 @@
               "parliament": "bundestag",
               "slug": "marc-henrichmann",
               "label": "Marc Henrichmann",
-              "count": 72,
-              "updatedAt": "2026-12-09T00:00:00.000Z",
+              "count": 73,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/marc-henrichmann/rss.xml",
               "externalFeeds": [
                 {
@@ -11766,7 +11775,7 @@
               "parliament": "bundestag",
               "slug": "marcel-queckemeyer",
               "label": "Marcel Queckemeyer",
-              "count": 237,
+              "count": 239,
               "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/marcel-queckemeyer/rss.xml",
               "externalFeeds": [
@@ -11798,7 +11807,7 @@
               "parliament": "bundestag",
               "slug": "mareike-hermeier",
               "label": "Mareike Hermeier",
-              "count": 411,
+              "count": 412,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/mareike-hermeier/rss.xml",
               "externalFeeds": [
@@ -11830,7 +11839,7 @@
               "parliament": "bundestag",
               "slug": "maren-kaminski",
               "label": "Maren Kaminski",
-              "count": 308,
+              "count": 309,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/maren-kaminski/rss.xml",
               "externalFeeds": [
@@ -12118,8 +12127,8 @@
               "parliament": "bundestag",
               "slug": "martin-sichert",
               "label": "Martin Sichert",
-              "count": 299,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 300,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/martin-sichert/rss.xml",
               "externalFeeds": [
                 {
@@ -12150,8 +12159,8 @@
               "parliament": "bundestag",
               "slug": "martina-kempf",
               "label": "Martina Kempf",
-              "count": 381,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 382,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/martina-kempf/rss.xml",
               "externalFeeds": [
                 {
@@ -12230,8 +12239,8 @@
               "parliament": "bundestag",
               "slug": "matthias-david-mieves",
               "label": "Matthias David Mieves",
-              "count": 65,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 66,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/matthias-david-mieves/rss.xml",
               "externalFeeds": [
                 {
@@ -12294,8 +12303,8 @@
               "parliament": "bundestag",
               "slug": "matthias-hiller",
               "label": "Matthias Hiller",
-              "count": 79,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 81,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/matthias-hiller/rss.xml",
               "externalFeeds": [
                 {
@@ -12502,7 +12511,7 @@
               "parliament": "bundestag",
               "slug": "michael-arndt",
               "label": "Michael Arndt",
-              "count": 232,
+              "count": 234,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/michael-arndt/rss.xml",
               "externalFeeds": [
@@ -12632,8 +12641,8 @@
               "parliament": "bundestag",
               "slug": "michael-kaufmann",
               "label": "Michael Kaufmann",
-              "count": 402,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 403,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/michael-kaufmann/rss.xml",
               "externalFeeds": [
                 {
@@ -12648,8 +12657,8 @@
               "parliament": "bundestag",
               "slug": "michael-kellner",
               "label": "Michael Kellner",
-              "count": 240,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 241,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/michael-kellner/rss.xml",
               "externalFeeds": [
                 {
@@ -12744,8 +12753,8 @@
               "parliament": "bundestag",
               "slug": "mirze-edis",
               "label": "Mirze Edis",
-              "count": 367,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 368,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/mirze-edis/rss.xml",
               "externalFeeds": [
                 {
@@ -12872,7 +12881,7 @@
               "parliament": "bundestag",
               "slug": "nicole-gohlke",
               "label": "Nicole Gohlke",
-              "count": 314,
+              "count": 315,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/nicole-gohlke/rss.xml",
               "externalFeeds": [
@@ -12888,8 +12897,8 @@
               "parliament": "bundestag",
               "slug": "nicole-hess",
               "label": "Nicole Hess",
-              "count": 409,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 410,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/nicole-hess/rss.xml",
               "externalFeeds": [
                 {
@@ -12936,8 +12945,8 @@
               "parliament": "bundestag",
               "slug": "niklas-wagener",
               "label": "Niklas Wagener",
-              "count": 107,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 108,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/niklas-wagener/rss.xml",
               "externalFeeds": [
                 {
@@ -13000,8 +13009,8 @@
               "parliament": "bundestag",
               "slug": "nora-seitz",
               "label": "Nora Seitz",
-              "count": 71,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 72,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/nora-seitz/rss.xml",
               "externalFeeds": [
                 {
@@ -13096,8 +13105,8 @@
               "parliament": "bundestag",
               "slug": "olav-gutting",
               "label": "Olav Gutting",
-              "count": 62,
-              "updatedAt": "2026-11-27T00:00:00.000Z",
+              "count": 64,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/olav-gutting/rss.xml",
               "externalFeeds": [
                 {
@@ -13176,8 +13185,8 @@
               "parliament": "bundestag",
               "slug": "ophelia-nick",
               "label": "Ophelia Nick",
-              "count": 118,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 119,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ophelia-nick/rss.xml",
               "externalFeeds": [
                 {
@@ -13256,8 +13265,8 @@
               "parliament": "bundestag",
               "slug": "pascal-reddig",
               "label": "Pascal Reddig",
-              "count": 75,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 77,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/pascal-reddig/rss.xml",
               "externalFeeds": [
                 {
@@ -13304,8 +13313,8 @@
               "parliament": "bundestag",
               "slug": "paul-schmidt",
               "label": "Paul Schmidt",
-              "count": 567,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 568,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/paul-schmidt/rss.xml",
               "externalFeeds": [
                 {
@@ -13512,8 +13521,8 @@
               "parliament": "bundestag",
               "slug": "rainer-galla",
               "label": "Rainer Galla",
-              "count": 217,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 218,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/rainer-galla/rss.xml",
               "externalFeeds": [
                 {
@@ -13768,7 +13777,7 @@
               "parliament": "bundestag",
               "slug": "ricarda-lang",
               "label": "Ricarda Lang",
-              "count": 124,
+              "count": 125,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ricarda-lang/rss.xml",
               "externalFeeds": [
@@ -14081,8 +14090,8 @@
               "parliament": "bundestag",
               "slug": "sandra-carstensen",
               "label": "Sandra Carstensen",
-              "count": 70,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 71,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sandra-carstensen/rss.xml",
               "externalFeeds": [
                 {
@@ -14145,7 +14154,7 @@
               "parliament": "bundestag",
               "slug": "sarah-vollath",
               "label": "Sarah Vollath",
-              "count": 411,
+              "count": 413,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sarah-vollath/rss.xml",
               "externalFeeds": [
@@ -14170,8 +14179,8 @@
               "parliament": "bundestag",
               "slug": "sascha-lensing",
               "label": "Sascha Lensing",
-              "count": 420,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 421,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sascha-lensing/rss.xml",
               "externalFeeds": [
                 {
@@ -14314,8 +14323,8 @@
               "parliament": "bundestag",
               "slug": "sebastian-maack",
               "label": "Sebastian Maack",
-              "count": 416,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 417,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sebastian-maack/rss.xml",
               "externalFeeds": [
                 {
@@ -14346,8 +14355,8 @@
               "parliament": "bundestag",
               "slug": "sebastian-roloff",
               "label": "Sebastian Roloff",
-              "count": 99,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 101,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sebastian-roloff/rss.xml",
               "externalFeeds": [
                 {
@@ -14579,8 +14588,8 @@
               "parliament": "bundestag",
               "slug": "sonja-eichwede",
               "label": "Sonja Eichwede",
-              "count": 80,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 81,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sonja-eichwede/rss.xml",
               "externalFeeds": [
                 {
@@ -14595,7 +14604,7 @@
               "parliament": "bundestag",
               "slug": "sonja-lemke",
               "label": "Sonja Lemke",
-              "count": 547,
+              "count": 549,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/sonja-lemke/rss.xml",
               "externalFeeds": [
@@ -14627,7 +14636,7 @@
               "parliament": "bundestag",
               "slug": "soren-pellmann",
               "label": "Sören Pellmann",
-              "count": 265,
+              "count": 266,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/soren-pellmann/rss.xml",
               "externalFeeds": [
@@ -14700,8 +14709,8 @@
               "parliament": "bundestag",
               "slug": "stefan-moller",
               "label": "Stefan Möller",
-              "count": 289,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 291,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/stefan-moller/rss.xml",
               "externalFeeds": [
                 {
@@ -14716,8 +14725,8 @@
               "parliament": "bundestag",
               "slug": "stefan-nacke",
               "label": "Stefan Nacke",
-              "count": 64,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 65,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/stefan-nacke/rss.xml",
               "externalFeeds": [
                 {
@@ -14828,8 +14837,8 @@
               "parliament": "bundestag",
               "slug": "stefanie-hubig",
               "label": "Stefanie Hubig",
-              "count": 126,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 127,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/stefanie-hubig/rss.xml",
               "externalFeeds": [
                 {
@@ -14876,7 +14885,7 @@
               "parliament": "bundestag",
               "slug": "steffen-kotre",
               "label": "Steffen Kotré",
-              "count": 162,
+              "count": 164,
               "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/steffen-kotre/rss.xml",
               "externalFeeds": [
@@ -14908,7 +14917,7 @@
               "parliament": "bundestag",
               "slug": "stella-merendino",
               "label": "Stella Merendino",
-              "count": 297,
+              "count": 299,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/stella-merendino/rss.xml",
               "externalFeeds": [
@@ -14940,8 +14949,8 @@
               "parliament": "bundestag",
               "slug": "stephan-brandner",
               "label": "Stephan Brandner",
-              "count": 454,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 455,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/stephan-brandner/rss.xml",
               "externalFeeds": [
                 {
@@ -15029,8 +15038,8 @@
               "parliament": "bundestag",
               "slug": "susanne-hierl",
               "label": "Susanne Hierl",
-              "count": 89,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 90,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/susanne-hierl/rss.xml",
               "externalFeeds": [
                 {
@@ -15221,8 +15230,8 @@
               "parliament": "bundestag",
               "slug": "thomas-dietz",
               "label": "Thomas Dietz",
-              "count": 410,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 411,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/thomas-dietz/rss.xml",
               "externalFeeds": [
                 {
@@ -15253,8 +15262,8 @@
               "parliament": "bundestag",
               "slug": "thomas-fetsch",
               "label": "Thomas Fetsch",
-              "count": 326,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 328,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/thomas-fetsch/rss.xml",
               "externalFeeds": [
                 {
@@ -15381,8 +15390,8 @@
               "parliament": "bundestag",
               "slug": "thomas-silberhorn",
               "label": "Thomas Silberhorn",
-              "count": 81,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 82,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/thomas-silberhorn/rss.xml",
               "externalFeeds": [
                 {
@@ -15406,8 +15415,8 @@
               "parliament": "bundestag",
               "slug": "thomas-stephan",
               "label": "Thomas Stephan",
-              "count": 343,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 344,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/thomas-stephan/rss.xml",
               "externalFeeds": [
                 {
@@ -15582,8 +15591,8 @@
               "parliament": "bundestag",
               "slug": "tobias-ebenberger",
               "label": "Tobias Ebenberger",
-              "count": 626,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 627,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/tobias-ebenberger/rss.xml",
               "externalFeeds": [
                 {
@@ -15767,8 +15776,8 @@
               "parliament": "bundestag",
               "slug": "ulrike-schielke-ziesing",
               "label": "Ulrike Schielke-Ziesing",
-              "count": 215,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 216,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/ulrike-schielke-ziesing/rss.xml",
               "externalFeeds": [
                 {
@@ -15888,8 +15897,8 @@
               "parliament": "bundestag",
               "slug": "vinzenz-glaser",
               "label": "Vinzenz Glaser",
-              "count": 242,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 243,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/vinzenz-glaser/rss.xml",
               "externalFeeds": [
                 {
@@ -16096,8 +16105,8 @@
               "parliament": "bundestag",
               "slug": "zada-salihovic",
               "label": "Zada Salihovic",
-              "count": 474,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 476,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/zada-salihovic/rss.xml",
               "externalFeeds": [
                 {
@@ -16112,8 +16121,8 @@
               "parliament": "bundestag",
               "slug": "zoe-mayer",
               "label": "Zoe Mayer",
-              "count": 98,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 99,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/personen/zoe-mayer/rss.xml",
               "externalFeeds": [
                 {
@@ -16130,8 +16139,8 @@
               "parliament": "bundestag",
               "slug": "afd",
               "label": "Fraktion AfD",
-              "count": 5610,
-              "updatedAt": "2026-12-21T00:00:00.000Z",
+              "count": 5628,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/afd/rss.xml"
             },
             {
@@ -16139,8 +16148,8 @@
               "parliament": "bundestag",
               "slug": "bundesregierung",
               "label": "Fraktion Bundesregierung",
-              "count": 2367,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 2370,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/bundesregierung/rss.xml"
             },
             {
@@ -16148,8 +16157,8 @@
               "parliament": "bundestag",
               "slug": "bundnis-90-die-gruenen",
               "label": "Fraktion BÜNDNIS 90/DIE GRÜNEN",
-              "count": 1014,
-              "updatedAt": "2026-12-21T00:00:00.000Z",
+              "count": 1016,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/bundnis-90-die-gruenen/rss.xml"
             },
             {
@@ -16157,8 +16166,8 @@
               "parliament": "bundestag",
               "slug": "cdu-csu",
               "label": "Fraktion CDU/CSU",
-              "count": 3506,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 3528,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/cdu-csu/rss.xml"
             },
             {
@@ -16166,7 +16175,7 @@
               "parliament": "bundestag",
               "slug": "die-linke",
               "label": "Fraktion Die Linke",
-              "count": 2670,
+              "count": 2683,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/die-linke/rss.xml"
             },
@@ -16184,8 +16193,8 @@
               "parliament": "bundestag",
               "slug": "spd",
               "label": "Fraktion SPD",
-              "count": 2309,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 2321,
+              "updatedAt": "2026-12-18T00:00:00.000Z",
               "rssUrl": "wiki/bundestag/wp-21/fraktion/spd/rss.xml"
             }
           ]
@@ -17142,8 +17151,8 @@
               "parliament": "sachsen",
               "slug": "mario-beger",
               "label": "Mario Beger",
-              "count": 87,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 88,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/personen/mario-beger/rss.xml"
             },
             {
@@ -17250,8 +17259,8 @@
               "parliament": "sachsen",
               "slug": "nam-duy-nguyen",
               "label": "Nam Duy Nguyen",
-              "count": 77,
-              "updatedAt": "2026-12-09T00:00:00.000Z",
+              "count": 80,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/personen/nam-duy-nguyen/rss.xml"
             },
             {
@@ -17556,8 +17565,8 @@
               "parliament": "sachsen",
               "slug": "ronny-kupke",
               "label": "Ronny Kupke",
-              "count": 144,
-              "updatedAt": "2026-12-21T00:00:00.000Z",
+              "count": 146,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/personen/ronny-kupke/rss.xml"
             },
             {
@@ -17682,8 +17691,8 @@
               "parliament": "sachsen",
               "slug": "susanne-schaper",
               "label": "Susanne Schaper",
-              "count": 391,
-              "updatedAt": "2026-12-10T00:00:00.000Z",
+              "count": 402,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/personen/susanne-schaper/rss.xml"
             },
             {
@@ -17981,7 +17990,7 @@
               "parliament": "sachsen",
               "slug": "afd",
               "label": "Fraktion AfD",
-              "count": 3772,
+              "count": 3773,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/afd/rss.xml"
             },
@@ -17990,8 +17999,8 @@
               "parliament": "sachsen",
               "slug": "bsw",
               "label": "Fraktion BSW",
-              "count": 1012,
-              "updatedAt": "2026-12-21T00:00:00.000Z",
+              "count": 1014,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/bsw/rss.xml"
             },
             {
@@ -17999,8 +18008,8 @@
               "parliament": "sachsen",
               "slug": "bundnisgruene",
               "label": "Fraktion BÜNDNISGRÜNE",
-              "count": 1049,
-              "updatedAt": "2026-12-15T00:00:00.000Z",
+              "count": 1050,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/bundnisgruene/rss.xml"
             },
             {
@@ -18008,8 +18017,8 @@
               "parliament": "sachsen",
               "slug": "cdu",
               "label": "Fraktion CDU",
-              "count": 537,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 539,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/cdu/rss.xml"
             },
             {
@@ -18017,8 +18026,8 @@
               "parliament": "sachsen",
               "slug": "die-linke",
               "label": "Fraktion Die Linke",
-              "count": 1515,
-              "updatedAt": "2026-12-21T00:00:00.000Z",
+              "count": 1530,
+              "updatedAt": "2026-12-22T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/die-linke/rss.xml"
             },
             {
@@ -18035,8 +18044,8 @@
               "parliament": "sachsen",
               "slug": "spd",
               "label": "Fraktion SPD",
-              "count": 248,
-              "updatedAt": "2026-12-04T00:00:00.000Z",
+              "count": 250,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/spd/rss.xml"
             }
           ]
@@ -20256,8 +20265,8 @@
               "parliament": "hessen",
               "slug": "andreas-lichert",
               "label": "Andreas Lichert",
-              "count": 27,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 28,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/andreas-lichert/rss.xml"
             },
             {
@@ -20310,8 +20319,8 @@
               "parliament": "hessen",
               "slug": "arno-enners",
               "label": "Arno Enners",
-              "count": 75,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 77,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/arno-enners/rss.xml"
             },
             {
@@ -20337,8 +20346,8 @@
               "parliament": "hessen",
               "slug": "bernd-erich-vohl",
               "label": "Bernd-Erich Vohl",
-              "count": 95,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 97,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/bernd-erich-vohl/rss.xml"
             },
             {
@@ -20382,8 +20391,8 @@
               "parliament": "hessen",
               "slug": "christian-rohde",
               "label": "Christian Rohde",
-              "count": 104,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 106,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/christian-rohde/rss.xml"
             },
             {
@@ -20418,8 +20427,8 @@
               "parliament": "hessen",
               "slug": "christoph-sippel",
               "label": "Christoph Sippel",
-              "count": 24,
-              "updatedAt": "2026-11-30T00:00:00.000Z",
+              "count": 25,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/christoph-sippel/rss.xml"
             },
             {
@@ -20445,7 +20454,7 @@
               "parliament": "hessen",
               "slug": "daniel-may",
               "label": "Daniel May",
-              "count": 33,
+              "count": 35,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/daniel-may/rss.xml"
             },
@@ -20571,8 +20580,8 @@
               "parliament": "hessen",
               "slug": "gerhard-barsch",
               "label": "Gerhard Bärsch",
-              "count": 76,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 78,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/gerhard-barsch/rss.xml"
             },
             {
@@ -20625,8 +20634,8 @@
               "parliament": "hessen",
               "slug": "hans-jurgen-muller-witzenhausen",
               "label": "Hans-Jürgen Müller(Witzenhausen)",
-              "count": 31,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 32,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/hans-jurgen-muller-witzenhausen/rss.xml"
             },
             {
@@ -20661,8 +20670,8 @@
               "parliament": "hessen",
               "slug": "heiko-scholz",
               "label": "Heiko Scholz",
-              "count": 22,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 23,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/heiko-scholz/rss.xml"
             },
             {
@@ -20778,8 +20787,8 @@
               "parliament": "hessen",
               "slug": "julia-herz",
               "label": "Julia Herz",
-              "count": 19,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 20,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/julia-herz/rss.xml"
             },
             {
@@ -20814,8 +20823,8 @@
               "parliament": "hessen",
               "slug": "kathrin-anders",
               "label": "Kathrin Anders",
-              "count": 34,
-              "updatedAt": "2026-12-02T00:00:00.000Z",
+              "count": 35,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/kathrin-anders/rss.xml"
             },
             {
@@ -20868,8 +20877,8 @@
               "parliament": "hessen",
               "slug": "klaus-gagel",
               "label": "Klaus Gagel",
-              "count": 39,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 40,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/klaus-gagel/rss.xml"
             },
             {
@@ -20904,8 +20913,8 @@
               "parliament": "hessen",
               "slug": "lothar-mulch",
               "label": "Lothar Mulch",
-              "count": 31,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 32,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/lothar-mulch/rss.xml"
             },
             {
@@ -20931,8 +20940,8 @@
               "parliament": "hessen",
               "slug": "marcus-bocklet",
               "label": "Marcus Bocklet",
-              "count": 24,
-              "updatedAt": "2026-11-04T00:00:00.000Z",
+              "count": 25,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/marcus-bocklet/rss.xml"
             },
             {
@@ -20985,8 +20994,8 @@
               "parliament": "hessen",
               "slug": "martina-feldmayer",
               "label": "Martina Feldmayer",
-              "count": 52,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 53,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/martina-feldmayer/rss.xml"
             },
             {
@@ -21111,8 +21120,8 @@
               "parliament": "hessen",
               "slug": "mirjam-glanz",
               "label": "Mirjam Glanz",
-              "count": 23,
-              "updatedAt": "2026-12-03T00:00:00.000Z",
+              "count": 24,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/mirjam-glanz/rss.xml"
             },
             {
@@ -21156,8 +21165,8 @@
               "parliament": "hessen",
               "slug": "olaf-schwaier",
               "label": "Olaf Schwaier",
-              "count": 32,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 33,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/olaf-schwaier/rss.xml"
             },
             {
@@ -21183,8 +21192,8 @@
               "parliament": "hessen",
               "slug": "pascal-schleich",
               "label": "Pascal Schleich",
-              "count": 95,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 97,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/pascal-schleich/rss.xml"
             },
             {
@@ -21210,8 +21219,8 @@
               "parliament": "hessen",
               "slug": "patrick-schenk-frankfurt",
               "label": "Patrick Schenk(Frankfurt)",
-              "count": 26,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 27,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/patrick-schenk-frankfurt/rss.xml"
             },
             {
@@ -21255,8 +21264,8 @@
               "parliament": "hessen",
               "slug": "robert-lambrou",
               "label": "Robert Lambrou",
-              "count": 64,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 66,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/robert-lambrou/rss.xml"
             },
             {
@@ -21264,8 +21273,8 @@
               "parliament": "hessen",
               "slug": "roman-bausch",
               "label": "Roman Bausch",
-              "count": 35,
-              "updatedAt": "2026-12-03T00:00:00.000Z",
+              "count": 36,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/roman-bausch/rss.xml"
             },
             {
@@ -21300,8 +21309,8 @@
               "parliament": "hessen",
               "slug": "sandra-weegels",
               "label": "Sandra Weegels",
-              "count": 83,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 85,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/sandra-weegels/rss.xml"
             },
             {
@@ -21471,8 +21480,8 @@
               "parliament": "hessen",
               "slug": "vanessa-gronemann",
               "label": "Vanessa Gronemann",
-              "count": 58,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 60,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/vanessa-gronemann/rss.xml"
             },
             {
@@ -21480,8 +21489,8 @@
               "parliament": "hessen",
               "slug": "volker-richter",
               "label": "Volker Richter",
-              "count": 80,
-              "updatedAt": "2026-12-16T00:00:00.000Z",
+              "count": 82,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/personen/volker-richter/rss.xml"
             },
             {
@@ -21509,8 +21518,8 @@
               "parliament": "hessen",
               "slug": "afd",
               "label": "Fraktion AfD",
-              "count": 438,
-              "updatedAt": "2026-12-18T00:00:00.000Z",
+              "count": 440,
+              "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/fraktion/afd/rss.xml"
             },
             {
@@ -21518,7 +21527,7 @@
               "parliament": "hessen",
               "slug": "bundnis-90-die-gruenen",
               "label": "Fraktion BÜNDNIS 90/DIE GRÜNEN",
-              "count": 326,
+              "count": 331,
               "updatedAt": "2026-12-21T00:00:00.000Z",
               "rssUrl": "wiki/hessen/wp-21/fraktion/bundnis-90-die-gruenen/rss.xml"
             },

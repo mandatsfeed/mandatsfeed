@@ -1,5 +1,49 @@
 # Updates
 
+## 2026-12-22 12:11
+
+Insgesamt **17645 neu**, **0 aktualisiert**, **0 entfernt** in 3 Parlamenten.
+
+### Deutscher Bundestag
+
++17619 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Rede | Antrag | Kleine Anfrage | Große Anfrage | Gesetzentwurf | Abstimmung |
+|---|---|---|---|---|---|---|
+| AfD | +3249 | +330 | +2063 | +14 | +52 | +45 |
+| BSW | +13 | — | — | — | — | — |
+| Bundesregierung | +2438 | — | — | — | — | — |
+| BÜNDNIS 90/DIE GRÜNEN | +105 | +276 | +618 | +2 | +19 | — |
+| CDU/CSU | +3570 | +12 | — | — | +1 | +45 |
+| Die Linke | +1716 | +203 | +741 | +3 | +2 | +45 |
+| FDP | +57 | +9 | +20 | — | +2 | — |
+| Fraktionslose Abgeordnete | +103 | +3 | — | — | +5 | +45 |
+| SPD | +2355 | +12 | — | — | +1 | +45 |
+| unbekannt | — | +3 | +71 | — | — | — |
+
+### Sächsischer Landtag
+
++19 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Antrag | Kleine Anfrage |
+|---|---|---|
+| AfD | — | +1 |
+| BSW | — | +2 |
+| BÜNDNISGRÜNE | +1 | — |
+| CDU | +2 | — |
+| Die Linke | +1 | +14 |
+| SPD | +2 | — |
+
+### Hessischer Landtag
+
++7 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Kleine Anfrage |
+|---|---|
+| AfD | +2 |
+| BÜNDNIS 90/DIE GRÜNEN | +5 |
+
+
 ## 2026-12-21 12:23
 
 Insgesamt **17563 neu**, **0 aktualisiert**, **0 entfernt** in 3 Parlamenten.

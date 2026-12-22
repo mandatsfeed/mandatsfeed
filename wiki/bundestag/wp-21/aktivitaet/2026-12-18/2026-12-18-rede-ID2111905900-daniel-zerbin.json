@@ -1,0 +1,30 @@
+{
+  "id": "dip-rede-ID2111905900",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Jugendliche Intensiv- und Mehrfachtäter bundesweit erfassen – Erkenntnisgrundlage verbessern und konsequentes Handeln ermöglichen",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "daniel-zerbin",
+      "name": "Daniel Zerbin",
+      "name_padoka": "Zerbin, Daniel",
+      "role": "redner",
+      "fraktion": "AfD",
+      "titel": "Dr."
+    }
+  ],
+  "fraktionen": [
+    "afd"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}

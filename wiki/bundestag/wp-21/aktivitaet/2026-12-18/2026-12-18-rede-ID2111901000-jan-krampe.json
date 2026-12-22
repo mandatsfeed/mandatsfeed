@@ -1,0 +1,29 @@
+{
+  "id": "dip-rede-ID2111901000",
+  "source": "dip",
+  "parliament": "bundestag",
+  "wp": 21,
+  "type": "rede",
+  "title": "Zusatzpunkt 29",
+  "date": "2026-12-18",
+  "persons": [
+    {
+      "slug": "jan-krampe",
+      "name": "Jan Krampe",
+      "name_padoka": "Krampe, Jan",
+      "role": "redner",
+      "fraktion": "Die Linke"
+    }
+  ],
+  "fraktionen": [
+    "die-linke"
+  ],
+  "plenarprotokoll": {
+    "nr": "21/119",
+    "date": "2026-12-18",
+    "page": 15230
+  },
+  "document": {
+    "url": "https://dserver.bundestag.de/btp/21/21119.pdf"
+  }
+}
