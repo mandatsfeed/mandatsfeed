@@ -1,0 +1,28 @@
+{
+  "id": "edas-ka-8-9533",
+  "source": "edas",
+  "parliament": "sachsen",
+  "wp": 8,
+  "type": "kleine_anfrage",
+  "title": "Bürokratiebelastung durch die EU-Verpackungsverordnung (PPWR) für sächsische Handwerksbetriebe und weitere KMU",
+  "date": "2026-12-22",
+  "drsNr": "8/9533",
+  "persons": [
+    {
+      "slug": "jorg-scheibe",
+      "name": "Jörg Scheibe",
+      "name_padoka": "Scheibe, Jörg",
+      "role": "fragesteller",
+      "fraktion": "BSW"
+    }
+  ],
+  "fraktionen": [
+    "bsw"
+  ],
+  "document": {
+    "url": "https://redas.landtag.sachsen.de/redas/download?datei_id=56214",
+    "filename": "Drs_8_9533_0.pdf"
+  },
+  "subtype": "Kleine Anfrage",
+  "status": "ohne_antwort"
+}
