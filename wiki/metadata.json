@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:31:14.435Z",
+  "generatedAt": "2026-12-28T13:44:27.822Z",
   "parliaments": [
     {
       "slug": "bundestag",
@@ -17493,8 +17493,8 @@
               "parliament": "sachsen",
               "slug": "rico-gebhardt",
               "label": "Rico Gebhardt",
-              "count": 218,
-              "updatedAt": "2026-12-17T00:00:00.000Z",
+              "count": 219,
+              "updatedAt": "2026-12-23T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/personen/rico-gebhardt/rss.xml"
             },
             {
@@ -18017,8 +18017,8 @@
               "parliament": "sachsen",
               "slug": "bundnisgruene",
               "label": "Fraktion BÜNDNISGRÜNE",
-              "count": 1058,
-              "updatedAt": "2026-12-22T00:00:00.000Z",
+              "count": 1060,
+              "updatedAt": "2026-12-23T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/bundnisgruene/rss.xml"
             },
             {
@@ -18035,8 +18035,8 @@
               "parliament": "sachsen",
               "slug": "die-linke",
               "label": "Fraktion Die Linke",
-              "count": 1530,
-              "updatedAt": "2026-12-22T00:00:00.000Z",
+              "count": 1531,
+              "updatedAt": "2026-12-23T00:00:00.000Z",
               "rssUrl": "wiki/sachsen/wp-8/fraktion/die-linke/rss.xml"
             },
             {
