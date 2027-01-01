@@ -1,5 +1,27 @@
 # Updates
 
+## 2027-01-01 13:09
+
+Insgesamt **17644 neu**, **0 aktualisiert**, **0 entfernt** in 1 Parlament.
+
+### Deutscher Bundestag
+
++17644 neu · ~0 aktualisiert · -0 entfernt
+
+| Fraktion | Rede | Antrag | Kleine Anfrage | Große Anfrage | Gesetzentwurf | Abstimmung |
+|---|---|---|---|---|---|---|
+| AfD | +3249 | +331 | +2073 | +14 | +52 | +45 |
+| BSW | +13 | — | — | — | — | — |
+| Bundesregierung | +2438 | — | — | — | — | — |
+| BÜNDNIS 90/DIE GRÜNEN | +105 | +276 | +625 | +2 | +19 | — |
+| CDU/CSU | +3570 | +12 | — | — | +1 | +45 |
+| Die Linke | +1716 | +203 | +748 | +3 | +2 | +45 |
+| FDP | +57 | +9 | +20 | — | +2 | — |
+| Fraktionslose Abgeordnete | +103 | +3 | — | — | +5 | +45 |
+| SPD | +2355 | +12 | — | — | +1 | +45 |
+| unbekannt | — | +3 | +71 | — | — | — |
+
+
 ## 2026-12-31 12:46
 
 Insgesamt **17644 neu**, **0 aktualisiert**, **0 entfernt** in 1 Parlament.
